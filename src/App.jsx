@@ -4,6 +4,7 @@ import WeatherCard from './components/WeatherCard';
 import DetailsGrid from './components/DetailsGrid';
 import Forecast from './components/Forecast';
 import { fetchWeatherByCity } from './services/weatherService';
+import { themeFor } from './utils/weather';
 import './App.css';
 
 const DEFAULT_CITY = 'Toronto';
@@ -70,8 +71,11 @@ export default function App() {
     setCity(searchedCity);
   }, []);
 
+  // Background colour changes with the weather (clear, cloudy, rain, snow, thunder, fog, day/night).
+  const theme = weather ? themeFor(weather.current.weather_code, weather.current.is_day) : 'clear-day';
+
   return (
-    <div className="app">
+    <div className={`app theme-${theme}`}>
       <main className="container">
         <header className="header">
           <h1>Weather App</h1>
@@ -126,13 +130,6 @@ export default function App() {
             <p>No weather data yet. Search for a city above to get started.</p>
           </div>
         )}
-
-        <footer className="footer">
-          <p>
-            Data: Open-Meteo Geocoding &amp; Forecast APIs (no key required) · Icons: OpenWeatherMap ·
-            Mackenzie Hodgson — 101597352 · COMP3123 Lab Test 2
-          </p>
-        </footer>
       </main>
     </div>
   );

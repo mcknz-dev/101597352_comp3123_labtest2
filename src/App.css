@@ -7,6 +7,46 @@ body {
   color: #222;
 }
 
+.app {
+  min-height: 100vh;
+}
+
+/* Background colour changes with the weather */
+.theme-clear-day { background-color: #87ceeb; }
+.theme-clear-night { background-color: #1e3a8a; }
+.theme-cloudy-day { background-color: #d1d5db; }
+.theme-cloudy-night { background-color: #4b5563; }
+.theme-rain-day { background-color: #60a5fa; }
+.theme-rain-night { background-color: #1e40af; }
+.theme-snow-day { background-color: #e0f2fe; }
+.theme-snow-night { background-color: #818cf8; }
+.theme-thunder-day { background-color: #a78bfa; }
+.theme-thunder-night { background-color: #5b21b6; }
+.theme-fog-day { background-color: #e5e7eb; }
+.theme-fog-night { background-color: #6b7280; }
+
+/* White text on the dark night backgrounds */
+.theme-clear-night,
+.theme-cloudy-night,
+.theme-rain-night,
+.theme-thunder-night,
+.theme-fog-night {
+  color: white;
+}
+
+.theme-clear-night .header h1,
+.theme-cloudy-night .header h1,
+.theme-rain-night .header h1,
+.theme-thunder-night .header h1,
+.theme-fog-night .header h1,
+.theme-clear-night .subtitle,
+.theme-cloudy-night .subtitle,
+.theme-rain-night .subtitle,
+.theme-thunder-night .subtitle,
+.theme-fog-night .subtitle {
+  color: white;
+}
+
 .container {
   max-width: 700px;
   margin: 0 auto;
@@ -211,13 +251,6 @@ body {
   color: white;
   font-size: 15px;
   cursor: pointer;
-}
-
-.footer {
-  margin-top: 20px;
-  text-align: center;
-  font-size: 13px;
-  color: #555;
 }
 
 @media (max-width: 640px) {
