@@ -1,4 +1,4 @@
-/* Weather App — COMP3123 Lab Test 2 */
+/* Weather App - COMP3123 Lab Test 2 */
 
 body {
   margin: 0;
@@ -33,7 +33,7 @@ body {
   color: #222;
 }
 
-/* White text on the dark night backgrounds — header only, not the cards */
+/* White text on the dark night backgrounds - header only, not the cards */
 .theme-clear-night .header h1,
 .theme-cloudy-night .header h1,
 .theme-rain-night .header h1,

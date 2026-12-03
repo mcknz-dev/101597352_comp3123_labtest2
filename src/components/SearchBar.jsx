@@ -21,7 +21,7 @@ export default function SearchBar({ onSearch, loading }) {
       subscription.unsubscribe();
       subject.complete();
     };
-    // onSearch is stable (useCallback in App) — subscribe once on mount.
+    // onSearch is stable (useCallback in App) - subscribe once on mount.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 

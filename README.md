@@ -1,6 +1,6 @@
-# Weather App — COMP3123 Lab Test 2
+# Weather App - COMP3123 Lab Test 2
 
-Mackenzie Hodgson — 101597352
+Mackenzie Hodgson - 101597352
 COMP3123 Full Stack Development I, George Brown College
 
 A React weather app. Search for a city and it shows the current weather and a 5-day forecast.
