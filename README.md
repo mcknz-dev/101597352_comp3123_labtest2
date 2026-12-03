@@ -1,4 +1,5 @@
-# Weather Now — COMP3123 Lab Test 2
+# Weather Now 
+#COMP3123 Lab Test 2
 
 A React weather app that lets you search any city and see its current weather
 plus a 5-day forecast.
@@ -89,29 +90,3 @@ No environment variables or API keys are required.
         └── weather.js          # WMO code mapping, icons, compass, temp/time formatting
 ```
 
-## Screenshots
-
-<!-- Screenshots to be added -->
-
-- Home page — Toronto weather on load
-- Search result — another city
-- 5-day forecast view
-- Mobile view
-
-## Notes / Assumptions
-
-- The handout allows a free public weather API as an alternative to
-  OpenWeatherMap; Open-Meteo was chosen because it needs no API key and no
-  signup, so the app works out of the box with no configuration.
-- City search uses the first (best) match returned by the Open-Meteo Geocoding
-  API. If a name matches multiple places, the top result is used.
-- Temperatures are fetched in Celsius from the API; the °F toggle converts
-  client-side.
-- Sunrise/sunset and local time use the city's own timezone returned by the
-  API (`timezone=auto`).
-- Recent searches are stored in the browser's localStorage only.
-```
-
-## License
-
-Course project — COMP3123 Lab Test 2.
